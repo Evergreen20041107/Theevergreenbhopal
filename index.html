@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Evergreen Bhopal - Online Store</title>
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #2e7d32;
+            --secondary-color: #ffd700;
+            --text-color: #333;
+            --light-bg: #f4f4f4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Header & Logo */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            font-size: 30px;
+            color: var(--secondary-color);
+        }
+
+        .shop-name h1 {
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .shop-name p {
+            font-size: 12px;
+            color: #ddd;
+        }
+
+        .cta-btn {
+            background-color: #25d366;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: #128c7e;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 { font-size: 36px; margin-bottom: 10px; }
+        .hero p { font-size: 18px; margin-bottom: 20px; }
+
+        /* Delivery Areas */
+        .delivery-zones {
+            padding: 40px 20px;
+            background-color: var(--light-bg);
+            text-align: center;
+        }
+
+        .zones-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .zone-tag {
+            background: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* Products Section */
+        .products {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+            position: relative;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            border: 1px solid #eee;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            background: white;
+        }
+
+        .product-card:hover { transform: translateY(-5px); }
+
+        .product-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-title { font-size: 18px; font-weight: bold; margin-bottom: 8px; }
+        .product-price { color: var(--primary-color); font-size: 20px; font-weight: 700; margin-bottom: 15px; }
+
+        .order-wp-btn {
+            display: block;
+            background-color: #25d366;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        /* Live Tracking Simulation Section */
+        .tracking-section {
+            background-color: #fff;
+            padding: 50px 20px;
+            text-align: center;
+            border-top: 2px solid var(--light-bg);
+        }
+
+        .tracking-box {
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            background: var(--light-bg);
+        }
+
+        .tracking-input {
+            width: 70%;
+            padding: 12px;
+            border: 1px solid #ddd; /* सुधारा गया */
+            border-radius: 8px 0 0 8px;
+            outline: none;
+        }
+
+        .tracking-btn {
+            width: 28%;
+            padding: 12px;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 0 8px 8px 0;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .status-display {
+            margin-top: 20px;
+            display: none;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        /* Footer / Contact */
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-info { margin-bottom: 20px; }
+        .footer-info p { margin: 5px 0; }
+
+        @media (max-width: 768px) {
+            header { flex-direction: column; gap: 15px; text-align: center; }
+            .tracking-input { width: 100%; border-radius: 8px; margin-bottom: 10px; } /* मोबाइल के लिए बेहतर स्पेसिंग */
+            .tracking-btn { width: 100%; border-radius: 8px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo-container">
+            <div class="logo-icon"><i class="fas fa-leaf"></i></div>
+            <div class="shop-name">
+                <h1>The Evergreen</h1>
+                <p>Bhopal • Pure & Fresh</p>
+            </div>
+        </div>
+        <a href="https://wa.me/917620318231?text=Hello%20The%20Evergreen%20Bhopal,%20I%20want%20to%20order%20something." class="cta-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i> Direct WhatsApp Order
+        </a>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <h2>ताज़ा और शुद्ध सामान, सीधे आपके घर!</h2>
+        <p>The Evergreen Bhopal से अब घर बैठे आर्डर करें।</p>
+        <p><i class="fas fa-phone-alt"></i> Call Us: 7620318231</p>
+    </section>
+
+    <!-- Delivery Zones -->
+    <section class="delivery-zones">
+        <h3><i class="fas fa-truck"></i> हमारी होम डिलीवरी के क्षेत्र (Home Delivery Areas)</h3>
+        <p>हम नीचे दिए गए सभी इलाकों में तेज़ी से डिलीवरी करते हैं:</p>
+        <div class="zones-grid">
+            <div class="zone-tag">कृष्णा नगर</div>
+            <div class="zone-tag">द्वारका नगर</div>
+            <div class="zone-tag">इंडस सिटी केंपस</div>
+            <div class="zone-tag">पार्श्व कॉलोनी</div>
+            <div class="zone-tag">हरिसिद्धि कैंपस</div>
+            <div class="zone-tag">विनायक कैंपस</div>
+            <div class="zone-tag">इंडस स्टेट कॉलोनी</div>
+            <div class="zone-tag">राजेंद्र नगर</div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <h2 class="section-title">हमारे प्रोडक्ट्स और रेट (Our Products)</h2>
+        
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1610348725531-843dff14692a?auto=format&fit=crop&w=400&q=80" alt="Fresh Vegetables" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">ताज़ा सब्ज़ियाँ (Premium Mix Veg Box)</div>
+                    <div class="product-price">₹199 / 2 Kg</div>
+                    <a href="https://wa.me/917620318231?text=Hi,%20I%20want%20to%20order%20Premium%20Mix%20Veg%20Box%20(Rs%20199)" target="_blank" class="order-wp-btn">
+                        <i class="fab fa-whatsapp"></i> WhatsApp पर आर्डर करें
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?auto=format&fit=crop&w=400&q=80" alt="Fresh Fruits" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">ताज़े फल की बास्केट (Fresh Fruit Basket)</div>
+                    <div class="product-price">₹349 / 1 Box</div>
+                    <a href="https://wa.me/917620318231?text=Hi,%20I%20want%20to%20order%20Fresh%20Fruit%20Basket%20(Rs%20349)" target="_blank" class="order-wp-btn">
+                        <i class="fab fa-whatsapp"></i> WhatsApp पर आर्डर करें
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1527018601619-a508a2be00cd?auto=format&fit=crop&w=400&q=80" alt="Daily Essentials" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">डेली एसेंशियल कॉम्बो (Daily Grocery Combo)</div>
+                    <div class="product-price">₹499 / Combo</div>
+                    <a href="https://wa.me/917620318231?text=Hi,%20I%20want%20to%20order%20Daily%20Grocery%20Combo%20(Rs%20499)" target="_blank" class="order-wp-btn">
+                        <i class="fab fa-whatsapp"></i> WhatsApp पर आर्डर करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Tracking Section -->
+    <section class="tracking-section">
+        <h2><i class="fas fa-map-marker-alt"></i> लाइव आर्डर ट्रैकिंग (Live Order Tracking)</h2>
+        <p>अपना आर्डर नंबर डालकर लाइव स्टेटस चेक करें</p>
+        <div class="tracking-box">
+            <input type="text" id="orderID" class="tracking-input" placeholder="अपना Order ID डालें (e.g. EG-102)">
+            <button onclick="trackOrder()" class="tracking-btn">Track</button>
+            <div id="statusDisplay" class="status-display"></div>
+        </div>
+    </section>
+
+    <!-- Footer & Address -->
+    <footer>
+        <div class="footer-info">
+            <h3>The Evergreen Bhopal</h3>
+            <p><i class="fas fa-map-marked-alt"></i> <strong>पता:</strong> near SBI Bank, Rajendra Nagar road, krishna Nagar, Bhopal - 462010</p>
+            <p><i class="fas fa-phone"></i> <strong>संपर्क:</strong> +91 7620318231</p>
+        </div>
+        <hr style="border-color:#444; margin-bottom:20px;">
+        <p>&copy; 2026 The Evergreen Bhopal. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Live Tracking Script -->
+    <script>
+        function trackOrder() {
+            const id = document.getElementById('orderID').value;
+            const statusDisplay = document.getElementById('statusDisplay');
+            
+            if(id.trim() === "") {
+                alert("कृपया सही Order ID दर्ज करें!");
+                return;
+            }
+            
+            statusDisplay.style.display = "block";
+            statusDisplay.innerHTML = "⏳ आपका आर्डर ढूंढा जा रहा है...";
+            
+            setTimeout(() => {
+                const statuses = [
+                    "📦 आर्डर स्वीकार कर लिया गया है - दुकान पर पैक हो रहा है।",
+                    "🚴 डिलीवरी बॉय (कृष्णा नगर रोड) से आपकी तरफ निकल चुका है। 5 मिनट में पहुंचेगा।",
+                    "✅ आर्डर डिलीवर हो चुका है। Evergreen चुनने के लिए धन्यवाद!"
+                ];
+                const randomStatus = statuses[Math.floor(Math.random() * statuses.length)];
+                statusDisplay.innerHTML = `<strong>Status for ${id}:</strong> <br> ${randomStatus}`;
+            }, 1500);
+        }
+    </script>
+</body>
+</html>
+
