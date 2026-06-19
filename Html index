@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>द एवरग्रीन भोपाल - ताज़ा फल और सब्ज़ियाँ</title>
+    <!-- Tailwind CSS for Modern & Beautiful Styling -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f9f4;
+        }
+        .green-gradient {
+            background: linear-gradient(135deg, #1e5128 0%, #4e9f3d 100%);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header Section -->
+    <header class="green-gradient text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <!-- Professional CSS Logo for Fruits & Vegetables -->
+                <div class="bg-white p-2.5 rounded-full shadow-inner flex items-center justify-center">
+                    <i class="fa-solid fa-basket-shopping text-emerald-600 text-3xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold tracking-wide">द एवरग्रीन भोपाल</h1>
+                    <p class="text-xs text-emerald-200">ताज़ा फल एवं सब्ज़ियाँ | होम डिलीवरी</p>
+                </div>
+            </div>
+            <!-- Top Contact Button -->
+            <a href="https://wa.me/919329545074?text=नमस्ते%20द%20एवरग्रीन%20भोपाल,%20मुझे%20ताज़ा%20फल%20और%20सब्ज़ियाँ%20ऑर्डर%20करनी%20हैं।" 
+               target="_blank" 
+               class="bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-2 px-5 rounded-full flex items-center gap-2 shadow-md transition duration-300 transform hover:scale-105">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>9329545074</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-emerald-900 text-white py-16 px-4 text-center overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=1000');"></div>
+        <div class="relative container mx-auto max-w-3xl">
+            <span class="bg-amber-500 text-emerald-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">हर घर तक ताज़गी</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold my-4 leading-tight">बिना किसी अतिरिक्त दाम के, ताज़ा फल और सब्ज़ियाँ सीधे आपके घर!</h2>
+            <p class="text-emerald-100 text-lg mb-8">द एवरग्रीन भोपाल लेकर आया है आपके लिए आपके पसंदीदा कैंपस में फ्री होम डिलीवरी की सुविधा। हमारे पास रेट लिस्ट देखने की ज़रूरत नहीं, सीधे व्हाट्सएप पर संपर्क करें और अपना ऑर्डर लिखवाएं।</p>
+            
+            <!-- Main Shop Now Button -->
+            <div class="flex justify-center">
+                <a href="https://wa.me/919329545074?text=नमस्ते%20द%20एवरग्रीन%20भोपाल,%20मुझे%20ताज़ा%20फल%20और%20सब्ज़ियाँ%20ऑर्डर%20करनी%20हैं।" 
+                   target="_blank" 
+                   class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xl py-4 px-10 rounded-full flex items-center gap-3 shadow-lg transition duration-300 transform hover:scale-105">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>शॉप नाउ (Shop Now)</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="container mx-auto px-4 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-emerald-100 text-center">
+                <div class="text-emerald-600 text-4xl mb-3"><i class="fa-solid fa-leaf"></i></div>
+                <h3 class="text-xl font-bold mb-2">100% ताज़ा और शुद्ध</h3>
+                <p class="text-gray-600 text-sm">हम सीधे चुनिंदा मंडियों और खेतों से बेहतरीन गुणवत्ता के फल और सब्ज़ियाँ आप तक पहुँचाते हैं।</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-emerald-100 text-center">
+                <div class="text-emerald-600 text-4xl mb-3"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                <h3 class="text-xl font-bold mb-2">सुरक्षित होम डिलीवरी</h3>
+                <p class="text-gray-600 text-sm">आपके ऑर्डर को पूरी साफ़-सफ़ाई के साथ पैक करके सीधे आपके घर के दरवाज़े तक पहुँचाया जाता है।</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-emerald-100 text-center">
+                <div class="text-emerald-600 text-4xl mb-3"><i class="fa-solid fa-comment-sms"></i></div>
+                <h3 class="text-xl font-bold mb-2">व्हाट्सएप पर आसान ऑर्डर</h3>
+                <p class="text-gray-600 text-sm">कोई वेबसाइट अकाउंट या ऐप डाउनलोड करने का झंझट नहीं, बस एक व्हाट्सएप मैसेज करें और ऑर्डर पाएं।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Locations Section -->
+    <section class="bg-white py-12 border-t border-b border-emerald-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold text-emerald-800 mb-2">हमारे डिलीवरी क्षेत्र (Delivery Locations)</h2>
+            <p class="text-gray-600 mb-8 max-w-xl mx-auto">हम भोपाल के इन प्रमुख कैंपस और कॉलोनियों में हर घर जाकर होम डिलीवरी की सुविधा प्रदान करते हैं:</p>
+            
+            <div class="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
+                <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-4 py-2 rounded-xl font-medium shadow-sm"><i class="fa-solid fa-location-dot text-emerald-500 mr-1"></i> इंडस सिटी कैंपस</span>
+                <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-4 py-2 rounded-xl font-medium shadow-sm"><i class="fa-solid fa-location-dot text-emerald-500 mr-1"></i> पारस कॉलोनी</span>
+                <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-4 py-2 rounded-xl font-medium shadow-sm"><i class="fa-solid fa-location-dot text-emerald-500 mr-1"></i> हरिसिद्धि कैंपस</span>
+                <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-4 py-2 rounded-xl font-medium shadow-sm"><i class="fa-solid fa-location-dot text-emerald-500 mr-1"></i> विनायक कैंपस</span>
+                <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-4 py-2 rounded-xl font-medium shadow-sm"><i class="fa-solid fa-location-dot text-emerald-500 mr-1"></i> इंडस स्टेट कॉलोनी</span>
+                <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-4 py-2 rounded-xl font-medium shadow-sm"><i class="fa-solid fa-location-dot text-emerald-500 mr-1"></i> मिनाल रेसिडेंसी</span>
+                <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-4 py-2 rounded-xl font-medium shadow-sm"><i class="fa-solid fa-location-dot text-emerald-500 mr-1"></i> कृष्णानगर</span>
+                <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-4 py-2 rounded-xl font-medium shadow-sm"><i class="fa-solid fa-location-dot text-emerald-500 mr-1"></i> राजेंद्र नगर</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- QR Code & Ordering Section -->
+    <section class="container mx-auto px-4 py-12 max-w-4xl">
+        <div class="bg-emerald-50 rounded-3xl p-6 md:p-10 flex flex-col md:flex-row items-center gap-8 shadow-sm">
+            <div class="w-full md:w-1/2 text-center md:text-left">
+                <h2 class="text-2xl md:text-3xl font-bold text-emerald-900 mb-4">ऑर्डर कैसे करें?</h2>
+                <ol class="text-gray-700 space-y-4 mb-6 text-left list-decimal list-inside pl-2">
+                    <li>नीचे दिए गए <strong class="text-emerald-700">शॉप नाउ</strong> बटन पर क्लिक करें या दिए गए QR कोड को स्कैन करें।</li>
+                    <li>आप सीधे हमारे व्हाट्सएप चैट पर पहुँच जाएंगे।</li>
+                    <li>अपनी पसंद के फलों और सब्ज़ियों की सूची (List) और अपना पता लिखकर भेजें।</li>
+                    <li>हम आपका ऑर्डर तुरंत पैक करके आपके घर भिजवा देंगे।</li>
+                </ol>
+                <div class="flex flex-col sm:flex-row gap-3 items-center justify-center md:justify-start">
+                    <a href="https://wa.me/919329545074?text=नमस्ते%20द%20एवरग्रीन%20भोपाल,%20मुझे%20ताज़ा%20फल%20और%20सब्ज़ियाँ%20ऑर्डर%20करनी%20हैं।" 
+                       target="_blank" 
+                       class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-6 rounded-full flex items-center gap-2 shadow-md w-full sm:w-auto justify-center">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>अभी ऑर्डर करें (Shop Now)</span>
+                    </a>
+                </div>
+            </div>
+            <!-- WhatsApp Image and Number Card -->
+            <div class="w-full md:w-1/2 flex flex-col items-center justify-center bg-white p-6 rounded-2xl shadow-md border border-emerald-100">
+                <p class="text-xs font-bold text-emerald-800 mb-3 bg-emerald-100 px-3 py-1 rounded-full"><i class="fa-solid fa-qrcode mr-1"></i> व्हाट्सएप क्यूआर कोड स्कैन करें</p>
+                <!-- Verbatim Reference to image.png -->
+                <img src="image.png" alt="द एवरग्रीन भोपाल व्हाट्सएप क्यूआर कोड" class="max-w-[260px] h-auto rounded-lg shadow-sm border border-gray-100">
+                <p class="text-sm font-bold text-gray-700 mt-4"><i class="fa-solid fa-phone text-emerald-600 mr-1"></i> व्हाट्सएप नंबर: 9329545074</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-emerald-950 text-emerald-200 py-10 px-4 text-center border-t border-emerald-900">
+        <div class="container mx-auto max-w-2xl">
+            <h3 class="text-xl font-bold text-white mb-2">द एवरग्रीन भोपाल</h3>
+            <p class="text-sm mb-6 text-emerald-300">शुद्धता, ताज़गी और बेहतरीन सेवा — सीधे आपके द्वार तक।</p>
+            
+            <div class="bg-emerald-900/50 p-4 rounded-xl text-sm text-emerald-100 inline-block text-left mb-6 border border-emerald-800/60">
+                <p class="font-semibold text-white mb-1"><i class="fa-solid fa-house-chimney text-amber-400 mr-1"></i> हमारा पता (Shop Address):</p>
+                <p>कृष्णा नगर, नियर एसबीआई बैंक, कोच फैक्ट्रीエリア,</p>
+                <p>भोपाल, मध्य प्रदेश</p>
+            </div>
+            
+            <p class="text-xs text-emerald-400/80">&copy; 2026 द एवरग्रीन भोपाल. सर्वाधिकार सुरक्षित।</p>
+        </div>
+    </footer>
+
+    <!-- Fixed Floating WhatsApp Button for Mobile Users -->
+    <a href="https://wa.me/919329545074?text=नमस्ते%20द%20एवरग्रीन%20भोपाल,%20मुझे%20ताज़ा%20फल%20और%20सब्ज़ियाँ%20ऑर्डर%20करनी%20हैं।" 
+       target="_blank" 
+       class="fixed bottom-6 right-6 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl flex items-center justify-center text-3xl z-50 transition duration-300 transform hover:scale-110 border-2 border-white"
+       title="व्हाट्सएप पर ऑर्डर करें">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
